@@ -10,6 +10,7 @@
     ./uxplay.nix
     ./rust.nix
     ./kdeconnect.nix
+    ./prism.nix
     
   ];
 }
